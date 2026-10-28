@@ -31,5 +31,5 @@
 <!-- Zwei Dinge, welche es an der THM gibt, die für den Terminplaner jedoch
      keine Rolle spielen, je mit einer kurzen Begründung. -->
 
-- … — …
-- … — …
+-Mensa—spielt für den plan keine Rolle da es dort nur essen gibt 
+-Freizeitangebote—nur für den spaß und zusammenkommen von Studenten
